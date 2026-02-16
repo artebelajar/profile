@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmad Dev · portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+    <nav class="navbar">
+      <div class="logo">Ahmad Afan Shobari</div>
+      <ul class="nav-links">
+        <li><a href="#">Beranda</a></li>
+        <li><a href="#proyek">Proyek</a></li>
+        <li><a href="#keahlian">Keahlian</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-content">
+        <span class="badge"><i class="fas fa-rocket" style="margin-right: 6px;"></i> portfolio 2025</span>
+        <h1>Membangun <span>website</span> yang interaktif</h1>
+        <p class="hero-desc">Halo, saya Ahmad — pengembang front‑end & back-end (fullstuck). Saya suka menciptakan pengalaman web yang cepat, responsif, dan interaktif.</p>
+        <div class="btn-group">
+          <a href="#proyek" class="btn btn-outline"><i class="fas fa-arrow-down"></i> Lihat karya</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="profile-pic">
+          <img src="./assets/gambar-cv.png" width='400' height='400' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='45' r='30' fill='%23fbbf24' /%3E%3Ccircle cx='35' cy='40' r='5' fill='%231e293b' /%3E%3Ccircle cx='65' cy='40' r='5' fill='%231e293b' /%3E%3Cpath d='M35 60 Q50 75, 65 60' stroke='%231e293b' stroke-width='4' fill='none' stroke-linecap='round' /%3E%3Crect x='43' y='70' width='14' height='20' fill='%232563eb' /%3E%3C/svg%3E" alt="avatar aruna">
+        </div>
+      </div>
+    </header>
+
+    <div class="counter-row" id="counterSection">
+      <div class="counter-box">
+        <div class="counter-number" id="projectCount">0</div>
+        <div class="counter-label">Proyek selesai</div>
+      </div>
+      <div class="counter-box">
+        <div class="counter-number" id="clientCount">0</div>
+        <div class="counter-label">Klien puas</div>
+      </div>
+      <div class="counter-box">
+        <div class="counter-number" id="yearCount">0</div>
+        <div class="counter-label">Tahun pengalaman</div>
+      </div>
+    </div>
+
+    <section id="keahlian">
+      <h2 class="section-title">Keahlian inti</h2>
+      <div class="skills-grid">
+        <div class="skill-card"><i class="fab fa-html5"></i><h3>HTML5</h3><p>Semantik & aksesibel</p></div>
+        <div class="skill-card"><i class="fab fa-css3-alt"></i><h3>CSS3</h3><p>Flex/Grid, animasi</p></div>
+        <div class="skill-card"><i class="fab fa-js"></i><h3>JavaScript</h3><p>ES6+ DOM interaktif</p></div>
+        <div class="skill-card"><i class="fab fa-js"></i><h3>Figma</h3><p>UI & UX</p></div>
+        <div class="skill-card"><i class="fas fa-mobile-alt"></i><h3>Responsive</h3><p>Mobile first</p></div>
+        <div class="skill-card"><i class="fas fa-mobile-alt"></i><h3>Inkscape</h3><p>Design</p></div>
+      </div>
+    </section>
+
+    <section id="proyek">
+      <h2 class="section-title">Proyek terbaru</h2>
+      <div class="projects-grid" id="projectList">
+        <div class="project-item" data-id="1">
+          <div class="project-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Portfolio Kreatif</h3>
+          <p>Website portofolio fotografer dengan galeri lightbox dan mode gelap.</p>
+          <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+          <a href="#" class="project-link">Lihat proyek <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="project-item" data-id="2">
+          <div class="project-icon"><i class="fas fa-cart-shopping"></i></div>
+          <h3>Everlore Store | Toko Baju Online</h3>
+          <p>Landing page e‑commerce dengan animasi produk dan keranjang sederhana.</p>
+          <div class="project-tags"><span class="tag">Hono</span><span class="tag">Supabase</span><span class="tag">Drizzle</span></div>
+          <a href="#" class="project-link">Lihat proyek <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="project-item" data-id="3">
+          <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>CuanKu | Dashboard Keuangan</h3>
+          <p>Analitik keuangan yang mudah dan sederhana.</p>
+          <div class="project-tags"><span class="tag">API</span><span class="tag">CSS</span></div>
+          <a href="#" class="project-link">Lihat proyek <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="project-item" data-id="4">
+          <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+          <h3>Todos | To-do App</h3>
+          <p>Todo list sederhana yang minimalis.</p>
+          <div class="project-tags"><span class="tag">API</span><span class="tag">CSS</span></div>
+          <a href="#" class="project-link">Lihat proyek <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact & footer (flex) -->
+    <div id="kontak">
+      <div class="contact-flex">
+        <div class="contact-info">
+          <h2>Mari ngobrol</h2>
+          <p><i class="fas fa-envelope" style="margin-right: 8px;"></i> aruna@work.dev · siap untuk kolaborasi!</p>
+        </div>
+        <div class="social-links">
+          <a href="#" aria-label="github"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="linkedin"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="dribbble"><i class="fab fa-dribbble"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer-bottom">
+      <p>© 2025 Aruna — dibuat dengan <i class="fas fa-heart" style="color: #dc2626;"></i> dan kode interaktif</p>
+    </footer>
+  </div>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
